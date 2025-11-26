@@ -1,0 +1,9 @@
+{
+  "courses": [
+    { "courseId": "20250567", "courseName": "Computer Networks" },
+    { "courseId": "20240112", "courseName": "Data Structure" },
+    { "courseId": "20250077", "courseName": "Database system" },
+    { "courseId": "20251022", "courseName": "Compilation principle" },
+    { "courseId": "20250001", "courseName": "Blockchain" }
+  ]
+}

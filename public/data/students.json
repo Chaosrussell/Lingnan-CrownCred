@@ -1,0 +1,54 @@
+{
+  "students": [
+    {
+      "username": "20230001",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20230002",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20240001",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20240002",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20240003",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20250001",
+      "password": "123456",
+      "wallet_address": ""
+    },
+    {
+      "username": "20260001",
+      "password": "123456",
+      "wallet_address": "0x44481B4CD872cBB91b4d62eDf1C29D0567f95b8d"
+    },
+    {
+      "username": "20260002",
+      "password": "123456",
+      "wallet_address": "0x55Ff61d9CbDcc75Cce76bed6f62E296B0737896A"
+    },
+    {
+      "username": "20260003",
+      "password": "123456",
+      "wallet_address": "0xC538E9A0aB4E532A4c9f27B64691522Bc7Cbc25b"
+    },
+    {
+      "username": "20260004",
+      "password": "123456",
+      "wallet_address": ""
+    }
+  ]
+}

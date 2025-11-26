@@ -1,0 +1,68 @@
+{
+  "a_students": [
+    {
+      "username": "20230001",
+      "CourseId": "20250567"
+    },
+    {
+      "username": "20230001",
+      "CourseId": "20240112"
+    },
+    {
+      "username": "20230002",
+      "CourseId": "20250077"
+    },
+    {
+      "username": "20240001",
+      "CourseId": "20251022"
+    },
+    {
+      "username": "20240002",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20240001",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20230001",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20250001",
+      "CourseId": "20250077"
+    },
+    {
+      "username": "20250001",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20260001",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20260002",
+      "CourseId": "20251022"
+    },
+    {
+      "username": "20260002",
+      "CourseId": "20250001"
+    },
+    {
+      "username": "20260003",
+      "CourseId": "20250567"
+    },
+    {
+      "username": "20260003",
+      "CourseId": "20240112"
+    },
+    {
+      "username": "20260003",
+      "CourseId": "20250077"
+    },
+    {
+      "username": "20260003",
+      "CourseId": "20251022"
+    }
+  ]
+}
